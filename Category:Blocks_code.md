@@ -1,0 +1,1 @@
+Intend to have all wiki pages that refer to Blocks_code have a category link.
