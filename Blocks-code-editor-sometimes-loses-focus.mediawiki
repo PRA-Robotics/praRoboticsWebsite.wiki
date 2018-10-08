@@ -1,0 +1,4 @@
+We have had problems with the block code editor not being able to click on a particular block or section and it just seems to follow your mouse pointer forever. When this happens, the only way we found to get around it was to exit the RC and DS FTC apps and restart them on the phone.
+
+[[Category:Blocks_code]]
+[[Category:Bug_workarounds]]
