@@ -1,0 +1,1 @@
+Intend to have all wiki pages that refer to Vuforia use this category.
