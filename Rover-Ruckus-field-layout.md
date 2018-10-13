@@ -1,1 +1,0 @@
-![](praRoboticsWebsite/FTC_roverruckus_field.jpg)
