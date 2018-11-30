@@ -5,3 +5,4 @@ The diagram above documents our best understanding of the layout of the Rover Ru
 There appears to be a bug (as of 07Oct2018), but the Z rotation we get from Vuforia when the selected camera is facing the RED target is +/-7 degrees when it should be +/- 173 degrees.
 
 [[Category:Vuforia]]
+[[Category:Bug_workarounds]]
